@@ -1,103 +1,693 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Giải Taekwondo tỉnh Tây Ninh</title>
-<meta name="claude:search" content="Trang điều lệ giải Taekwondo để xem: nội dung thi đấu, thời gian địa điểm, đối tượng, hồ sơ, khen thưởng và nút mở trang đăng ký. Nhiều màu, dùng được trên điện thoại.">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f3f6ff;--card:#fff;--ink:#14163a;--line:#d5dbf2;--red:#d40f37;--blue:#1746e0;--yel:#ffc400;--grn:#007a52;--vio:#7a2fd0;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1030;--card:#1a1d45;--ink:#f0f2ff;--line:#343972;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#0e1030;--card:#1a1d45;--ink:#f0f2ff;--line:#343972;color-scheme:dark}
-*{box-sizing:inherit}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Be Vietnam Pro',system-ui,sans-serif}
-header{background:linear-gradient(105deg,var(--red) 0 49.6%,var(--blue) 50.4%);color:#fff;padding:34px 16px 28px;text-align:center}
-h1{margin:0;font-size:clamp(1.6rem,5vw,3rem);font-weight:800;line-height:1.25}
-.belt{height:12px;background:linear-gradient(90deg,#fff 20%,var(--yel) 0 40%,var(--grn) 0 60%,var(--blue) 0 80%,var(--red) 0)}
-nav{position:relative;display:flex;overflow-x:auto;gap:8px;padding:12px;max-width:1000px;margin:auto}
-nav>*{flex:1 0 auto;white-space:nowrap;font:600 .95rem/1.3 'Be Vietnam Pro',system-ui,sans-serif;border:0;border-bottom:5px solid var(--c);border-radius:8px;padding:12px 16px;background:var(--card);color:var(--ink);cursor:pointer;text-align:center;text-decoration:none}
-nav [aria-selected=true]{background:var(--c);color:#fff}nav [aria-selected=true].y{color:#14163a}
-.go{background:var(--red);color:#fff;border-bottom-color:var(--yel)}
-main{max-width:1000px;margin:auto;padding:0 12px 100px}
-section{background:var(--card);border-radius:14px;padding:20px;border-top:7px solid var(--c)}
-h2{margin:0 0 12px;font-size:1.4rem}h3{margin:20px 0 6px;font-size:1.05rem}ul{padding-left:20px;margin:6px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px}
-.tile{border:2px solid var(--line);border-radius:12px;padding:12px 16px}.tile h3{margin-top:0}
-.big{font-size:1.5rem;font-weight:800;line-height:1.35}
-.go{display:inline-block;margin-top:14px;padding:12px 24px;border-radius:8px;font-weight:600;text-decoration:none}
-.next{display:block;margin:14px auto 0;background:none;border:0;color:var(--ink);font:600 .95rem 'Be Vietnam Pro',system-ui,sans-serif;cursor:pointer;padding:10px}
-#fab,#chat{position:fixed;right:14px;z-index:20}
-#fab{bottom:0;margin-bottom:calc(14px + env(safe-area-inset-bottom,0px));background:var(--vio);color:#fff;border:2px solid #fff;border-radius:30px;padding:12px 18px;font:600 1rem 'Be Vietnam Pro',system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 14px #0005}
-#chat{bottom:calc(78px + env(safe-area-inset-bottom,0px));width:min(360px,calc(100% - 28px));height:min(520px,calc(100% - 100px));background:var(--card);border:2px solid var(--vio);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 30px #0006}
-#chat[hidden]{display:none}#chat header{display:flex;justify-content:space-between;align-items:center;padding:6px 8px 6px 14px;background:var(--vio);font-weight:600}
-#x{background:none;border:0;color:#fff;font-size:1.6rem;line-height:1;padding:6px 10px;cursor:pointer}
-#chat iframe{flex:1;border:0;width:100%;background:#fff}#blocked{padding:16px;overflow:auto}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-section{margin-bottom:16px;scroll-margin-top:calc(84px + env(safe-area-inset-top,0px))}
-</style></head><body>
-<header><h1>Giải Taekwondo các câu lạc bộ tỉnh Tây Ninh</h1></header><div class="belt"></div>
-<nav id="nav" role="tablist">
-<button role="tab" style="--c:var(--blue)">Nội dung thi đấu</button>
-<button role="tab" style="--c:var(--grn)">Thời gian, địa điểm</button>
-<button role="tab" class="y" style="--c:var(--yel)">Đối tượng</button>
-<button role="tab" style="--c:var(--vio)">Hồ sơ đăng ký</button>
-<button role="tab" style="--c:var(--red)">Khen thưởng</button>
-</nav><main>
-<section style="--c:var(--blue)"><h2>Nội dung thi đấu</h2>
-<p>Kỹ thuật: Quyền cá nhân nam, cá nhân nữ, Đôi nam nữ.<br>Đối kháng cá nhân: nam. Nữ<br>Luật thi đấu áp dụng: Theo luật thi đấu hiện hành của Liên đoàn Taekwondo Việt Nam.</p>
-<h3>Quyền tiêu chuẩn: (loại trực tiếp 1 lần thua)</h3>
-<div class="grid"><div class="tile"><h3>Cá nhân</h3>Nam: Bốc thăm từ bài quyền 3 đến bài 9<br>Nữ: Bốc thăm từ bài quyền 3 đến bài 9</div>
-<div class="tile"><h3>Đôi</h3>Bốc thăm từ bài quyền 3 đến bài 9</div></div>
-<p>Thi 1 vòng tính điểm. Nếu bằng điểm sẽ tính tổng điểm trình bày của 05 giám khảo.</p>
-<h3>Đối kháng: (loại trực tiếp 1 lần thua)</h3>
-<div class="grid"><div class="tile"><h3>Hạng cân Nam:</h3> -33 KG, -36 KG, -39 KG, -42 KG, -45 KG, -48 KG, -55 KG </div>
-<div class="tile"><h3> Hạng cân Nam:</h3>-33 KG, -36 KG, -39 KG, -42 KG, -45 KG, -48 KG, -55 KG </div></div>
-<h3>Lưu ý:</h3><p>
-<li>Nội dung nào dưới 3 VĐV thì sẽ không tổ chức. <br></p>
-</p></section>
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Giải Taekwondo các câu lạc bộ tỉnh Tây Ninh</title>
+  <meta name="claude:search" content="Trang điều lệ giải Taekwondo để xem: nội dung thi đấu, thời gian địa điểm, đối tượng, hồ sơ, khen thưởng và nút mở trang đăng ký. Nhiều màu, dùng được trên điện thoại.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-2: #f8f9fd;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: rgba(15, 23, 42, 0.1);
+      --red: #d40f37;
+      --blue: #1746e0;
+      --yel: #f5b700;
+      --grn: #00875a;
+      --vio: #7c3aed;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05), 0 8px 24px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.12);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      color-scheme: light;
+    }
 
-<section style="--c:var(--grn)"><h2>Thời gian, địa điểm</h2><div class="grid">
-<div class="tile"><h3>Thời gian thi đấu</h3><div class="big">Ngày 21/01/2027</div></div>
-<div class="tile"><h3>Địa điểm</h3><div class="big">Nhà Thanh thiếu nhi Tây Ninh, Phường Tân An, tỉnh Tây Ninh.</div><a class="go" href="https://maps.app.goo.gl/9tkXxrCdLD6o5M2J9?g_st=az" target="_blank" rel="noopener">Chỉ đường</a></div>
-<div class="tile"><h3>Họp chuyên môn</h3><div class="big">Sẽ thông báo sau</div></div>
-<div class="tile"><h3>Hạn đăng ký online</h3><div class="big">Hết ngày 17/01/2027</div></div></div></section>
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme=light]) {
+        --bg: #090d1a;
+        --surface: #11172a;
+        --surface-2: #17203a;
+        --ink: #f1f5f9;
+        --muted: #94a3b8;
+        --line: rgba(241, 245, 249, 0.12);
+        --shadow-sm: 0 10px 28px rgba(0, 0, 0, 0.35);
+        --shadow-md: 0 18px 44px rgba(0, 0, 0, 0.55);
+        color-scheme: dark;
+      }
+    }
 
-<section style="--c:var(--yel)"><h2>Đối tượng tham dự</h2><ul>
-<li>VĐV đối kháng và quyền sinh năm 2008 trở về sau (từ 18 tuổi trở xuống), trình độ từ đai Đỏ cấp 4 trở lên.</li>
-<li>Có mã hội viên thuộc câu lạc bộ do Liên đoàn Taekwondo Tây Ninh quản lý, có tham gia thi cấp, đẳng trên địa bàn Long An (cũ).</li>
-<li>Có giấy khám sức khỏe của cơ quan y tế có thẩm quyền, giá trị trong 06 tháng tính đến ngày khai mạc.</li>
-<li>HLV đang sinh hoạt tại Liên đoàn Taekwondo Long An (cũ), có tên trong danh sách đăng ký mới được chỉ đạo.</li>
-<li>Mỗi VĐV chỉ thi cho 1 câu lạc bộ, đăng ký 1 hạng cân đối kháng và 2 nội dung quyền.</li></ul>
-<h3>Không được tham gia</h3><ul>
-<li>VĐV đang tập luyện và hưởng chế độ của đơn vị ngoài tỉnh; VĐV tuyến năng khiếu, tuyển trẻ của đơn vị khác.</li>
-<li>VĐV đang bị can án, bị kỷ luật của ngành TDTT, vi phạm quy định của Liên đoàn Taekwondo Việt Nam.</li>
-<li>VĐV đạt Huy chương vàng giải Nam Kim Long năm 2024, 2025 và VĐV không thuộc đơn vị khách mời của Ban tổ chức.</li></ul></section>
+    :root[data-theme=dark] {
+      --bg: #090d1a;
+      --surface: #11172a;
+      --surface-2: #17203a;
+      --ink: #f1f5f9;
+      --muted: #94a3b8;
+      --line: rgba(241, 245, 249, 0.12);
+      --shadow-sm: 0 10px 28px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 18px 44px rgba(0, 0, 0, 0.55);
+      color-scheme: dark;
+    }
 
-<section style="--c:var(--vio)"><h2>Hồ sơ đăng ký</h2><ul>
-<li>Đăng ký online trên hệ thống.</li><li>01 file hình 3x4 (có thể chụp bằng điện thoại, phải thấy rõ mặt).</li>
-<li>Lệ phí dự kiến: 200.000 đồng/nội dung.</li><li>Thời gian: từ ngày ban hành Điều lệ đến hết ngày 05/11/2025.</li>
-<li>Liên hệ: Ông Nguyễn Anh Thuận, ĐT (Zalo) <a href="tel:0355163685" style="color:inherit">035 516 3685</a>.</li></ul>
-<a class="go" href="https://taekwondo-app.github.io/giaitananl8-dangky/" target="_blank" rel="noopener">Đăng ký thi đấu</a></section>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
-<section style="--c:var(--red)"><h2>Khen thưởng, kỷ luật</h2>
-<h3>Cá nhân</h3><p>Huy chương, giấy khen cho hạng Nhất, Nhì, đồng hạng Ba.</p>
-<h3>Toàn đoàn</h3><p>Cờ lưu niệm cho các đoàn tham dự; Cờ, Cúp, tiền thưởng cho hạng Nhất, Nhì, đồng hạng Ba, tính theo tổng số huy chương vàng, bạc, đồng. Nếu bằng nhau, xét đơn vị có nhiều VĐV hơn.</p>
-<h3>Kỷ luật</h3><p>HLV, VĐV vi phạm điều lệ, quy định, gây mất đoàn kết: tùy mức độ, từ cảnh cáo đến truất quyền chỉ đạo (HLV) hoặc truất quyền thi đấu (VĐV, xóa thành tích cả giải). Trọng tài thiếu trung thực, thiên vị làm ảnh hưởng kết quả: truất quyền điều hành.</p></section>
-</main>
-<button id="fab" aria-expanded="false">💬 Hỏi đáp</button>
-<div id="chat" role="dialog" aria-label="Hỏi đáp" hidden><header><span>Hỏi đáp</span><button id="x" aria-label="Đóng">×</button></header>
-<div id="blocked" hidden>Bản xem này không cho nhúng trang ngoài nên khung hỏi đáp chưa hiển thị được.<br><a href=" https://script.google.com/macros/s/AKfycby2khivrRbzPrfPs0FJ0yh-giPIwZLtkSSyCNrazYz5FS2NChG-BIKmsAg9B92ioyZK1g/exec " target="_blank" rel="noopener" style="color:inherit">Mở hỏi đáp</a></div>
-<iframe title="Hỏi đáp" data-src=" https://script.google.com/macros/s/AKfycby2khivrRbzPrfPs0FJ0yh-giPIwZLtkSSyCNrazYz5FS2NChG-BIKmsAg9B92ioyZK1g/exec "></iframe></div>
-<script>
-const nav=document.getElementById('nav'),b=[...nav.children],s=[...document.querySelectorAll('section')];
-let cur=-1;
-function mark(i){if(i===cur)return;cur=i;b.forEach((x,j)=>x.setAttribute('aria-selected',i==j));
-nav.scrollTo({left:b[i].offsetLeft-(nav.clientWidth-b[i].offsetWidth)/2,behavior:'smooth'})}
-b.forEach((x,i)=>x.onclick=()=>s[i].scrollIntoView({behavior:'smooth'}));
-function spy(){const line=nav.getBoundingClientRect().bottom+60;let i=0;s.forEach((x,j)=>{if(x.getBoundingClientRect().top<=line)i=j});
-if(scrollY>0&&innerHeight+scrollY>=document.documentElement.scrollHeight-4)i=s.length-1;mark(i)}
-addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);
-const chat=document.getElementById('chat'),fab=document.getElementById('fab'),fr=chat.querySelector('iframe');
-function open(v){chat.hidden=!v;fab.setAttribute('aria-expanded',v);if(v&&!fr.src&&!fr.hidden)fr.src=fr.dataset.src}
-fab.onclick=()=>open(chat.hidden);document.getElementById('x').onclick=()=>open(false);
-document.addEventListener('securitypolicyviolation',e=>{if(/frame|child/.test(e.effectiveDirective)){fr.hidden=true;fr.style.display='none';document.getElementById('blocked').hidden=false}});
-spy();
-</script></body></html>
+    body {
+      margin: 0;
+      padding-top: env(safe-area-inset-top, 0);
+      padding-bottom: env(safe-area-inset-bottom, 0);
+      background:
+        radial-gradient(900px 420px at 15% -5%, rgba(212, 15, 55, 0.08), transparent 60%),
+        radial-gradient(900px 420px at 85% -5%, rgba(23, 70, 224, 0.1), transparent 60%),
+        var(--bg);
+      color: var(--ink);
+      font: 400 16px/1.65 "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(125deg, #9f0928 0%, var(--red) 45%, #1233a8 55%, var(--blue) 100%);
+      color: #fff;
+      padding: clamp(36px, 7vw, 64px) 20px clamp(32px, 6vw, 52px);
+      text-align: center;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+      background-size: 22px 22px;
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,.7), transparent);
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; max-width: 920px; margin: 0 auto; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(8px);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(1.65rem, 4.8vw, 3rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.22);
+    }
+    .hero-sub {
+      margin: 12px auto 22px;
+      max-width: 620px;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: clamp(0.95rem, 2vw, 1.08rem);
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font: 600 0.95rem/1.2 "Be Vietnam Pro", system-ui, sans-serif;
+      text-decoration: none;
+      border: 0;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--yel);
+      color: #14163a;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(6px);
+    }
+
+    .belt {
+      height: 8px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+    }
+    .belt span:nth-child(1) { background: #ffffff; }
+    .belt span:nth-child(2) { background: var(--yel); }
+    .belt span:nth-child(3) { background: var(--grn); }
+    .belt span:nth-child(4) { background: var(--blue); }
+    .belt span:nth-child(5) { background: var(--red); }
+
+    /* Sticky Nav */
+    .nav-wrap {
+      position: sticky;
+      top: env(safe-area-inset-top, 0px);
+      z-index: 20;
+      background: color-mix(in srgb, var(--bg) 84%, transparent);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav {
+      display: flex;
+      overflow-x: auto;
+      scrollbar-width: none;
+      gap: 8px;
+      padding: 10px 16px;
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+    nav::-webkit-scrollbar { display: none; }
+    nav button {
+      flex: 1 0 auto;
+      white-space: nowrap;
+      font: 600 0.9rem/1.25 "Be Vietnam Pro", system-ui, sans-serif;
+      border: 1px solid var(--line);
+      border-bottom: 3px solid var(--c);
+      border-radius: 12px;
+      padding: 10px 16px;
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    nav button:hover { border-color: var(--c); transform: translateY(-1px); }
+    nav button[aria-selected="true"] {
+      background: var(--c);
+      color: #fff;
+      border-color: var(--c);
+      box-shadow: 0 6px 16px color-mix(in srgb, var(--c) 32%, transparent);
+    }
+    nav button[aria-selected="true"].y { color: #14163a; }
+
+    /* Layout */
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 24px 16px 120px;
+      display: grid;
+      gap: 20px;
+    }
+
+    section {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: clamp(20px, 3.5vw, 30px);
+      box-shadow: var(--shadow-sm);
+      scroll-margin-top: calc(74px + env(safe-area-inset-top, 0px));
+    }
+    section::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+      background: var(--c);
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .sec-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      background: color-mix(in srgb, var(--c) 14%, transparent);
+      color: var(--c);
+      flex-shrink: 0;
+    }
+    h2 {
+      margin: 0;
+      font-size: clamp(1.2rem, 2.5vw, 1.45rem);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+    h3 {
+      margin: 22px 0 10px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    .meta-strip strong { color: var(--ink); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: 14px;
+    }
+
+    .tile {
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .tile h3 { margin: 0; font-size: 0.96rem; color: var(--muted); font-weight: 600; }
+    .big {
+      font-size: clamp(1.15rem, 2.4vw, 1.45rem);
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+    .sub-note { font-size: 0.92rem; color: var(--muted); line-height: 1.5; }
+
+    .weights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+    .chip {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      background: var(--surface);
+      border: 1px solid var(--line);
+    }
+
+    .callout {
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      border-left: 4px solid var(--c);
+      background: color-mix(in srgb, var(--c) 8%, var(--surface-2));
+      font-size: 0.94rem;
+    }
+
+    ul.clean {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+    }
+    ul.clean li {
+      position: relative;
+      padding-left: 26px;
+      font-size: 0.97rem;
+    }
+    ul.clean li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--c);
+    }
+    ul.ban li::before { background: var(--red); border-radius: 2px; transform: rotate(45deg); }
+
+    .go {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      padding: 10px 18px;
+      border-radius: 11px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      background: var(--c);
+      color: #fff;
+      box-shadow: 0 6px 16px color-mix(in srgb, var(--c) 28%, transparent);
+      transition: transform 0.16s ease, filter 0.16s ease;
+    }
+    .go:hover { transform: translateY(-1px); filter: brightness(1.06); }
+    .go-cta {
+      margin-top: 18px;
+      padding: 13px 24px;
+      background: linear-gradient(135deg, var(--red), var(--vio));
+      box-shadow: 0 10px 24px rgba(124, 58, 237, 0.28);
+    }
+
+    .contact-link {
+      color: var(--vio);
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1px dashed currentColor;
+    }
+
+    .reward-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: 14px;
+    }
+
+    /* Floating Chat */
+    #fab {
+      position: fixed;
+      right: 18px;
+      bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+      z-index: 40;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: linear-gradient(135deg, var(--vio), #5b21b6);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 13px 20px;
+      font: 700 0.96rem/1 "Be Vietnam Pro", system-ui, sans-serif;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.18s ease;
+    }
+    #fab:hover { transform: translateY(-2px); }
+
+    #chat {
+      position: fixed;
+      right: 18px;
+      bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+      z-index: 40;
+      width: min(380px, calc(100vw - 36px));
+      height: min(540px, calc(100dvh - 116px));
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--vio) 45%, var(--line));
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-md);
+    }
+    #chat[hidden] { display: none; }
+    #chat header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px 12px 18px;
+      background: linear-gradient(135deg, var(--vio), #5b21b6);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+    #x {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 0;
+      color: #fff;
+      font-size: 1.35rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+    #chat iframe { flex: 1; border: 0; width: 100%; background: #fff; }
+    #blocked {
+      padding: 20px;
+      overflow: auto;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    #blocked a {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--vio);
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Điều lệ giải đấu • Tây Ninh</div>
+      <h1>Giải Taekwondo các câu lạc bộ tỉnh Tây Ninh</h1>
+      <p class="hero-sub">Cập nhật nhanh nội dung thi đấu, lịch trình, điều kiện tham dự, hồ sơ đăng ký và cơ cấu khen thưởng.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://taekwondo-app.github.io/giaitananl8-dangky/" target="_blank" rel="noopener">Đăng ký thi đấu</a>
+        <a class="btn btn-ghost" href="#sec-time">Xem lịch &amp; địa điểm</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="belt" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="nav-wrap">
+    <nav id="nav" role="tablist" aria-label="Mục điều lệ">
+      <button role="tab" style="--c:var(--blue)">Nội dung thi đấu</button>
+      <button role="tab" style="--c:var(--grn)">Thời gian, địa điểm</button>
+      <button role="tab" class="y" style="--c:var(--yel)">Đối tượng</button>
+      <button role="tab" style="--c:var(--vio)">Hồ sơ đăng ký</button>
+      <button role="tab" style="--c:var(--red)">Khen thưởng</button>
+    </nav>
+  </div>
+
+  <main>
+    <section id="sec-content" style="--c:var(--blue)">
+      <div class="sec-head">
+        <div class="sec-badge">01</div>
+        <h2>Nội dung thi đấu</h2>
+      </div>
+      <div class="meta-strip">
+        <span><strong>Kỹ thuật:</strong> Quyền cá nhân nam, cá nhân nữ, Đôi nam nữ</span>
+        <span><strong>Đối kháng cá nhân:</strong> Nam, Nữ</span>
+        <span><strong>Luật áp dụng:</strong> Liên đoàn Taekwondo Việt Nam hiện hành</span>
+      </div>
+
+      <h3>Quyền tiêu chuẩn (loại trực tiếp 1 lần thua)</h3>
+      <div class="grid">
+        <div class="tile">
+          <h3>Cá nhân</h3>
+          <div class="sub-note"><strong>Nam:</strong> Bốc thăm từ bài quyền 3 đến bài 9<br><strong>Nữ:</strong> Bốc thăm từ bài quyền 3 đến bài 9</div>
+        </div>
+        <div class="tile">
+          <h3>Đôi</h3>
+          <div class="sub-note">Bốc thăm từ bài quyền 3 đến bài 9</div>
+        </div>
+      </div>
+      <div class="callout">Thi 1 vòng tính điểm. Nếu bằng điểm sẽ tính tổng điểm trình bày của 05 giám khảo.</div>
+
+      <h3>Đối kháng (loại trực tiếp 1 lần thua)</h3>
+      <div class="grid">
+        <div class="tile">
+          <h3>Hạng cân Nam</h3>
+          <div class="weights">
+            <span class="chip">-33 KG</span><span class="chip">-36 KG</span><span class="chip">-39 KG</span>
+            <span class="chip">-42 KG</span><span class="chip">-45 KG</span><span class="chip">-48 KG</span>
+            <span class="chip">-55 KG</span>
+          </div>
+        </div>
+        <div class="tile">
+          <h3>Hạng cân Nữ</h3>
+          <div class="weights">
+            <span class="chip">-33 KG</span><span class="chip">-36 KG</span><span class="chip">-39 KG</span>
+            <span class="chip">-42 KG</span><span class="chip">-45 KG</span><span class="chip">-48 KG</span>
+            <span class="chip">-55 KG</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout"><strong>Lưu ý:</strong> Nội dung nào dưới 3 VĐV thì sẽ không tổ chức.</div>
+    </section>
+
+    <section id="sec-time" style="--c:var(--grn)">
+      <div class="sec-head">
+        <div class="sec-badge">02</div>
+        <h2>Thời gian, địa điểm</h2>
+      </div>
+      <div class="grid">
+        <div class="tile">
+          <h3>Thời gian thi đấu</h3>
+          <div class="big">Ngày 21/01/2027</div>
+        </div>
+        <div class="tile">
+          <h3>Địa điểm</h3>
+          <div class="big">Nhà Thanh thiếu nhi Tây Ninh</div>
+          <div class="sub-note">Phường Tân An, tỉnh Tây Ninh.</div>
+          <div><a class="go" href="https://maps.app.goo.gl/9tkXxrCdLD6o5M2J9?g_st=az" target="_blank" rel="noopener">Chỉ đường</a></div>
+        </div>
+        <div class="tile">
+          <h3>Họp chuyên môn</h3>
+          <div class="big">Sẽ thông báo sau</div>
+        </div>
+        <div class="tile">
+          <h3>Hạn đăng ký online</h3>
+          <div class="big">Hết ngày 17/01/2027</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-eligible" style="--c:var(--yel)">
+      <div class="sec-head">
+        <div class="sec-badge">03</div>
+        <h2>Đối tượng tham dự</h2>
+      </div>
+      <ul class="clean">
+        <li>VĐV đối kháng và quyền sinh năm 2008 trở về sau (từ 18 tuổi trở xuống), trình độ từ đai Đỏ cấp 4 trở lên.</li>
+        <li>Có mã hội viên thuộc câu lạc bộ do Liên đoàn Taekwondo Tây Ninh quản lý, có tham gia thi cấp, đẳng trên địa bàn Long An (cũ).</li>
+        <li>Có giấy khám sức khỏe của cơ quan y tế có thẩm quyền, giá trị trong 06 tháng tính đến ngày khai mạc.</li>
+        <li>HLV đang sinh hoạt tại Liên đoàn Taekwondo Long An (cũ), có tên trong danh sách đăng ký mới được chỉ đạo.</li>
+        <li>Mỗi VĐV chỉ thi cho 1 câu lạc bộ, đăng ký 1 hạng cân đối kháng và 2 nội dung quyền.</li>
+      </ul>
+
+      <h3>Không được tham gia</h3>
+      <ul class="clean ban">
+        <li>VĐV đang tập luyện và hưởng chế độ của đơn vị ngoài tỉnh; VĐV tuyến năng khiếu, tuyển trẻ của đơn vị khác.</li>
+        <li>VĐV đang bị can án, bị kỷ luật của ngành TDTT, vi phạm quy định của Liên đoàn Taekwondo Việt Nam.</li>
+        <li>VĐV đạt Huy chương vàng giải Nam Kim Long năm 2026 và Giải ĐH TDTT tỉnh Tây Ninh.</li>
+        <li>VĐV không thuộc đơn vị khách mời của Ban tổ chức.</li>
+      </ul>
+    </section>
+
+    <section id="sec-docs" style="--c:var(--vio)">
+      <div class="sec-head">
+        <div class="sec-badge">04</div>
+        <h2>Hồ sơ đăng ký</h2>
+      </div>
+      <ul class="clean">
+        <li>Đăng ký online trên hệ thống.</li>
+        <li>01 file hình 3x4 (có thể chụp bằng điện thoại, phải thấy rõ mặt).</li>
+        <li>Lệ phí dự kiến: <strong>200.000 đồng/nội dung</strong> (Dự kiến).</li>
+        <li>Thời gian: từ ngày ban hành Điều lệ đến hết ngày 17/01/2027.</li>
+        <li>Liên hệ: Ông Nguyễn Anh Thuận, ĐT (Zalo) <a class="contact-link" href="tel:0355163685">035 516 3685</a>.</li>
+      </ul>
+      <a class="go go-cta" href="https://taekwondo-app.github.io/giaitananl8-dangky/" target="_blank" rel="noopener">Đăng ký thi đấu</a>
+    </section>
+
+    <section id="sec-awards" style="--c:var(--red)">
+      <div class="sec-head">
+        <div class="sec-badge">05</div>
+        <h2>Khen thưởng, kỷ luật</h2>
+      </div>
+      <div class="reward-grid">
+        <div class="tile">
+          <h3>Cá nhân</h3>
+          <div class="sub-note">Huy chương, giấy khen cho hạng Nhất, Nhì, đồng hạng Ba.</div>
+        </div>
+        <div class="tile">
+          <h3>Toàn đoàn</h3>
+          <div class="sub-note">Cờ lưu niệm cho các đoàn tham dự; Cờ, Cúp, tiền thưởng cho hạng Nhất, Nhì, đồng hạng Ba, tính theo tổng số huy chương vàng, bạc, đồng. Nếu bằng nhau, xét đơn vị có nhiều VĐV hơn.</div>
+        </div>
+      </div>
+      <h3>Kỷ luật</h3>
+      <div class="callout">HLV, VĐV vi phạm điều lệ, quy định, gây mất đoàn kết: tùy mức độ, từ cảnh cáo đến truất quyền chỉ đạo (HLV) hoặc truất quyền thi đấu (VĐV, xóa thành tích cả giải). Trọng tài thiếu trung thực, thiên vị làm ảnh hưởng kết quả: truất quyền điều hành.</div>
+    </section>
+  </main>
+
+  <button id="fab" aria-expanded="false">💬 Hỏi đáp</button>
+  <div id="chat" role="dialog" aria-label="Hỏi đáp" hidden>
+    <header>
+      <span>Hỏi đáp</span>
+      <button id="x" aria-label="Đóng">×</button>
+    </header>
+    <div id="blocked" hidden>
+      Bản xem này không cho nhúng trang ngoài nên khung hỏi đáp chưa hiển thị được.
+      <a href="https://script.google.com/macros/s/AKfycby2khivrRbzPrfPs0FJ0yh-giPIwZLtkSSyCNrazYz5FS2NChG-BIKmsAg9B92ioyZK1g/exec" target="_blank" rel="noopener">Mở hỏi đáp</a>
+    </div>
+    <iframe title="Hỏi đáp" data-src="https://script.google.com/macros/s/AKfycby2khivrRbzPrfPs0FJ0yh-giPIwZLtkSSyCNrazYz5FS2NChG-BIKmsAg9B92ioyZK1g/exec"></iframe>
+  </div>
+
+  <script>
+    const nav = document.getElementById('nav');
+    const tabs = [...nav.children];
+    const sections = [...document.querySelectorAll('section')];
+    let cur = -1;
+
+    function mark(i) {
+      if (i === cur) return;
+      cur = i;
+      tabs.forEach((btn, j) => btn.setAttribute('aria-selected', i === j));
+      nav.scrollTo({
+        left: tabs[i].offsetLeft - (nav.clientWidth - tabs[i].offsetWidth) / 2,
+        behavior: 'smooth'
+      });
+    }
+
+    tabs.forEach((btn, i) => {
+      btn.onclick = () => sections[i].scrollIntoView({ behavior: 'smooth' });
+    });
+
+    function spy() {
+      const line = nav.getBoundingClientRect().bottom + 64;
+      let i = 0;
+      sections.forEach((sec, j) => {
+        if (sec.getBoundingClientRect().top <= line) i = j;
+      });
+      if (scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 4) {
+        i = sections.length - 1;
+      }
+      mark(i);
+    }
+
+    addEventListener('scroll', spy, { passive: true });
+    addEventListener('resize', spy);
+
+    const chat = document.getElementById('chat');
+    const fab = document.getElementById('fab');
+    const fr = chat.querySelector('iframe');
+
+    function setOpen(v) {
+      chat.hidden = !v;
+      fab.setAttribute('aria-expanded', String(v));
+      if (v && !fr.src && !fr.hidden) fr.src = fr.dataset.src;
+    }
+
+    fab.onclick = () => setOpen(chat.hidden);
+    document.getElementById('x').onclick = () => setOpen(false);
+
+    document.addEventListener('securitypolicyviolation', (e) => {
+      if (/frame|child/.test(e.effectiveDirective)) {
+        fr.hidden = true;
+        fr.style.display = 'none';
+        document.getElementById('blocked').hidden = false;
+      }
+    });
+
+    spy();
+  </script>
+</body>
+</html>
